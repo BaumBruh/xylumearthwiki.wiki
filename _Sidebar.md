@@ -1,8 +1,13 @@
 ### Xylum
 *  [Info](https://github.com/BaumBruh/xylumearthwiki/wiki) <br>
 *  [Staff](https://github.com/BaumBruh/xylumearthwiki/wiki/Staff) <br>
+*  [Rules](https://github.com/BaumBruh/xylumearthwiki/wiki/Rules) <br>
+*  [Ranks](https://github.com/BaumBruh/xylumearthwiki/wiki/Ranks) <br>
 ### Earth
 *  [Vehicles](https://github.com/BaumBruh/xylumearthwiki/wiki/Vehicles) <br>
+*  [Custom-Crafting](https://github.com/BaumBruh/xylumearthwiki/wiki/CustomCrafting) <br>
 *  [Economy](https://github.com/BaumBruh/xylumearthwiki/wiki/Economy) <br>
 *  [ChestShop](https://github.com/BaumBruh/xylumearthwiki/wiki/Staff) <br>
 *  [Towny](https://github.com/BaumBruh/xylumearthwiki/wiki/Towny) <br>
+*  [mcMMO](https://github.com/BaumBruh/xylumearthwiki/wiki/mcMMO) <br>
+*  [Lockette](https://github.com/BaumBruh/xylumearthwiki/wiki/Lockette) <br>
