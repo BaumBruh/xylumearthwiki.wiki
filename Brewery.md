@@ -34,5 +34,11 @@ Hint: Precision is critical in difficult drinks. If you leave a drink distilling
 
 Ingredients:
 * 3 wheat
+Cooking time:
+* 8 minutes
+Age time:
+* 3 days
+Difficulty level: 
+*1
 
 
