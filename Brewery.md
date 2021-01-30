@@ -27,3 +27,5 @@ To age the distilled and/or fermented drink, simply right click the barrel and p
 Note: If a step such as distilling or aging is "missing" from a recipe, it is not needed in that recipe. You will ruin your drink if you add in an extra step that was not there. 
 
 Hint: Precision is critical in difficult drinks. If you leave a drink distilling or fermenting for too long you will ruin your drink.
+
+## Recipes
