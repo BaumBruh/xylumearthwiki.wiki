@@ -15,6 +15,7 @@ Note: Clicking the cauldron with a clock will tell you how long it has been ferm
 > 2. Place glowstone into the top slot of the brewing stand. (The glowstone dust will not get consumed).
 
 **Aging**
+
 A barrel is required to age your fermented drinks. A barrel can be created in a few ways, such as:
 * 8 wooden stairs in a barrel shape with a sign. (If you're confused on the shape feel free to ask for help).
 * Using a vanilla barrel.
