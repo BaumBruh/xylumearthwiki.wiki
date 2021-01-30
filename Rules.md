@@ -40,5 +40,5 @@
 > 2. English is the main language of this server. Please use it.
 > 3. Please do not @ any of the staff instead we ask you submit either a report or suggestion.
 > 4. Please post content in the appropriate chats.
-> 5. Do not pirate media and post it here.
+> 5. Do not post pirated media on the server.
 > 6. Posting gore or videos showing death in nsfw is cause for immediate ban from the discord. 
