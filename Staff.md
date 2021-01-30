@@ -10,4 +10,4 @@
 **@UsernameWasTaken#2255** - Staff In Training <br>
 **@UniqueSpace#9886**  - Staff In Training <br>
 
-You can always contact the staff via dms or join our Discord!
+You can always contact the staff via the Ticket System on Discord or in the #questions channel on our Discord!
