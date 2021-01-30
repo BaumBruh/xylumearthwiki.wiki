@@ -15,7 +15,7 @@
 * Or The Original Storage Owner Can Come Back And Remove The Sign For You. (Devs And Admin+ Can Remove Signs.)
 
 ## What Blocks And Containers You Can Private.
-* Players Can Private Chests, Furnaces, Doors
+* Players Can Private All sorts of blocks. For Example....
 - CHEST
 - TRAPPED_CHEST
 - BARREL
