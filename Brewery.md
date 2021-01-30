@@ -29,3 +29,7 @@ Note: If a step such as distilling or aging is "missing" from a recipe, it is no
 Hint: Precision is critical in difficult drinks. If you leave a drink distilling or fermenting for too long you will ruin your drink.
 
 ## Recipes
+
+**Wheatbeer**
+Ingredients:
+* 3 wheat
