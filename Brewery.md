@@ -40,10 +40,8 @@ Cooking time:
 * 8 minutes
 
 Age time:
-
 * 3 days
 
-Difficulty level: 
-* 1
+Difficulty level: 1
 
 
