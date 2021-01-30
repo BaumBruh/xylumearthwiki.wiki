@@ -1,6 +1,6 @@
 ## Overview
 
-**Effects:**
+### Effects:
 * Staggering movement, impaired speech, blindness, vomiting, etc.
 
 **Fermenting**
@@ -12,11 +12,11 @@
 
 Note: Clicking the cauldron with a clock will tell you how long it has been fermenting but setting a real life timer to keep track will also work.
 
-**Distilling**
+### Distilling
 > 1. Place the bottle which has your fermented brew into a slot of a brewing stand.
 > 2. Place glowstone into the top slot of the brewing stand. (The glowstone dust will not get consumed).
 
-**Aging**
+### Aging
 
 A barrel is required to age your fermented drinks. A barrel can be created in a few ways, such as:
 * 8 wooden stairs in a barrel shape with a sign. (If you're confused on the shape feel free to ask for help).
