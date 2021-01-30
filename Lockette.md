@@ -10,7 +10,7 @@
 
 ## How To Remove The Private Sign.
 
-* Mayors And Co-Mayors can do /plot clear removing all signs on the plot. 
+* Mayors And Co-Mayors can do /plot clear removing all signs on the plot. (Mayors Can Break It Without Commands)
 
 * Or The Original Storage Owner Can Come Back And Remove The Sign For You. (Devs And Admin+ Can Remove Signs.)
 
