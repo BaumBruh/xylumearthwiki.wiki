@@ -32,6 +32,8 @@
 > 22. Do not spawn kill or setup a trap that kills players.
 >      22a. Spawn traps are allowed, provided they do no harm to players.
 > 23. Do not build any hate flags, signs, or monuments.
+> 24. Do not destroy vehicles while they are in the owner's claims
+> 25. Vehicles may be destroyed in wilderness, or in claim's that aren't the vehicle owner's
 
 ### DISCORD RULES
 > 1. No advertising other discord servers or minecraft servers in this discord unless they are related to Xylum. The official channel for this is in #advertisements
@@ -39,3 +41,4 @@
 > 3. Please do not @ any of the staff instead we ask you submit either a report or suggestion.
 > 4. Please post content in the appropriate chats.
 > 5. Do not pirate media and post it here.
+> 6. Posting gore or videos showing death in nsfw is cause for immediate ban from the discord. 
