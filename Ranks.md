@@ -47,7 +47,7 @@
 > - Ability to mention players
 
 ### Alpha
-Everyone who joined before the 1st reset received this role. It is not buyable.
+> Everyone who joined before the 1st reset received this role. It is not buyable.
 
 ### Beta
-Everyone who joined before the 2nd reset received this role. It is not buyable.
+> Everyone who joined before the 2nd reset received this role. It is not buyable.
