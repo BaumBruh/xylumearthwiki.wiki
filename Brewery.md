@@ -44,4 +44,16 @@ Age time:
 
 Difficulty level: 1
 
+### Beer
 
+Ingredients:
+* 6 wheat
+
+Cooking time:
+
+* 8 minutes
+
+Age time:
+* 3 days
+
+Difficulty level: 1
