@@ -3,6 +3,7 @@
 *  [Staff](https://github.com/BaumBruh/xylumearthwiki/wiki/Staff) <br>
 *  [Rules](https://github.com/BaumBruh/xylumearthwiki/wiki/Rules) <br>
 *  [Ranks](https://github.com/BaumBruh/xylumearthwiki/wiki/Ranks) <br>
+*  [Voting](https://github.com/BaumBruh/xylumearthwiki/wiki/Voting) <br>
 ### Earth
 *  [Vehicles](https://github.com/BaumBruh/xylumearthwiki/wiki/Vehicles) <br>
 *  [Custom-Crafting](https://github.com/BaumBruh/xylumearthwiki/wiki/CustomCrafting) <br>
