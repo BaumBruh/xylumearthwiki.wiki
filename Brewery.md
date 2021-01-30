@@ -30,15 +30,9 @@ Hint: Precision is critical in difficult drinks. If you leave a drink distilling
 
 ## Recipes
 
-**Wheatbeer**
+### Wheatbeer
 
 Ingredients:
 * 3 wheat
 
 
-# test 
-
-## test
-
-
-### test
