@@ -11,3 +11,4 @@
 *  [Towny](https://github.com/BaumBruh/xylumearthwiki/wiki/Towny) <br>
 *  [mcMMO](https://github.com/BaumBruh/xylumearthwiki/wiki/mcMMO) <br>
 *  [Lockette](https://github.com/BaumBruh/xylumearthwiki/wiki/Lockette) <br>
+*  [Brewery](https://github.com/BaumBruh/xylumearthwiki/wiki/Brewery) <br>
