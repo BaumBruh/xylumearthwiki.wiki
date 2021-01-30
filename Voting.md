@@ -1,3 +1,4 @@
+**Voting Can Help Boost The Servers Popularity And Playerbase. It Also  benefits  you!**
 ### Voting
 Voting is a great way to help the server while also gaining money and rewards. How to vote?<br>
 **/vote** if you are on any Xylum Minecraft server<br>
