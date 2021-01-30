@@ -7,4 +7,8 @@ Minecraft IP: xylumearth.net <br>
 Official Discord invite: **https://discord.gg/yudyAjf** <br>
 Store: **http://store.xylumearth.net/** <be>
 
+Map: 1:800 realistic Earth map
+
+For plugin help, check out the wiki pages!
+
 
