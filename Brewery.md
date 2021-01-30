@@ -3,7 +3,7 @@
 ### Effects:
 * Staggering movement, impaired speech, blindness, vomiting, etc.
 
-**Fermenting**
+### Fermenting
 > 1. Place a cauldron over a heat source. Lava, ignited netherrack, or a campfire will work.
 > 2. Fill the cauldron with water.
 > 3. Put the ingredients in by right clicking the cauldron while holding said ingredient.
