@@ -59,3 +59,9 @@ Fuel Capacity: 790<br>
 Fuel Waste Speed: 0.80<br>
 
 ## Trains
+### Slow Train
+Price: 900<br>
+Max Speed: 0.7<br>
+Health: 50<br>
+Fuel Capacity: 1500<br>
+Fuel Waste Speed: 0.65<br>
