@@ -1,7 +1,9 @@
 A good HowTo: [**Click here for Youtube Tutorial**](https://www.youtube.com/watch?v=TtkyHRjjMak&feature=emb_title)
 
 ## Some facts
-Shift-RightClick to save your Vehicle. <br>
+**Shift-RightClick** to pick up your Vehicle. <br>
+**Shift-LeftClick** to put fuel into your Vehicle <br>
+**RightClick** to enter your vehicle or enter as passenger into a foreign vehicle <br>
 Bikes can go over steps and stairs.<br>
 Bikes can jump 1 block.<br>
 Cars can go over steps and stairs.<br>
