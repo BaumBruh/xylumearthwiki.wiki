@@ -4,21 +4,15 @@ A good HowTo: [**Click here for Youtube Tutorial**](https://www.youtube.com/watc
 **Shift-RightClick** to pick up your Vehicle. <br>
 **Shift-LeftClick** to put fuel into your Vehicle <br>
 **RightClick** to enter your vehicle or enter as passenger into a foreign vehicle <br>
-Bikes can go over steps and stairs.<br>
-Bikes can jump 1 block.<br>
-Cars can go over steps and stairs.<br>
-Cars can go backwards.<br>
-Cars can't jump.<br>
-You can change the train direction pressing "S" if you aren't moving<br>
 You can throw tnt from a plane if you have the correct permission by right clicking TNT.<br>
 Planes will only fly once the take off speed is reached.<br>
-You can move up or down the planes by looking down or up.<br>
-You can throw missiles from a tank if you have the correct permission by right clicking a fire_charge.<br>
-You can throw missiles from a helicopter if you have the correct permission by right clicking a fire_charge.<br>
+You can move up or down the planes by looking down or up.<be>
 Submarines: Right click to enter the front camera (You won't be able to move the submarine there), press space to exit the camera.<br>
 
 ## Bikes
-/bikeshop
+**/bikeshop** <br>
+Bikes can go over steps and stairs.<br>
+Bikes can jump 1 block.<br>
 ### Black
 Price: 400 <br>
 Max Speed: 1.0 <br>
@@ -39,7 +33,10 @@ Fuel Capacity: 575 <br>
 Fuel Waste Speed: 0.70 <br>
 
 ## Cars
-/carshop
+**/carshop**<br>
+Cars can go over steps and stairs.<br>
+Cars can go backwards.<br>
+Cars can't jump.<br>
 ### Black
 Price: 650 <br>
 Max Speed: 1.1 <br>
@@ -63,7 +60,8 @@ Fuel Capacity: 790<br>
 Fuel Waste Speed: 0.80<br>
 
 ## Trains
-/trainshop
+**/trainshop**<br>
+You can change the train direction pressing "S" if you aren't moving<br>
 ### Slow Train
 Price: 900<br>
 Max Speed: 0.7<br>
@@ -82,6 +80,7 @@ Max Speed: 1.1<br>
 Health: 60<br>
 Fuel Capacity: 1700<br>
 Fuel Waste Speed: 0.70<br>
+
 ## Rafts
 /raftshop
 ### Old
@@ -98,7 +97,8 @@ Max Speed: 1.0<br>
 Health: 16<br>
 
 ## Helicopters
-/helishop
+**/helishop**<br>
+You can throw missiles from a helicopter if you have the correct permission by right clicking a fire_charge.<br>
 ### Tiger (H1)
 Price: 3000<br>
 Max Speed: 0.8<br>
@@ -122,7 +122,8 @@ Fuel Capacity: 1000<br>
 Fuel Waste Speed: 1.4<br>
 
 ## Tanks
-/tankshop
+**/tankshop**<br>
+You can throw missiles from a tank if you have the correct permission by right clicking a fire_charge.<br>
 ### T-34 (T1)
 Price: 2700<br>
 Max Speed: 0.25<br>
