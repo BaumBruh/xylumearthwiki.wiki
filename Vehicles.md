@@ -90,4 +90,27 @@ Health: 14<br>
 Price: 325<br>
 Max Speed: 1.0<br>
 Health: 16<br>
+## Helicopters
+### Tiger (H1)
+Price: 3000<br>
+Max Speed: 0.8<br>
+Missile Power: 1.8<br>
+Health: 30<br>
+Fuel Capacity: 870<br>
+Fuel Waste Speed: 1.4<br>
+### Kamov KA-42 (H2)
+Price: 3500<br>
+Max Speed: 0.95<br> 
+Missile Power: 2.1<br> 
+Health: 35<br>
+Fuel Capacity: 950<br> 
+Fuel Waste Speed: 1.5<br>
+### Apache (H3)
+Price: 4000<br>
+Max Speed: 1.2<br>
+Missile Power: 2.5<br>
+Health: 39<br>
+Fuel Capacity: 1000<br> 
+Fuel Waste Speed: 1.4<br>
+## Tanks
 
