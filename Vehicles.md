@@ -16,6 +16,7 @@ You can throw missiles from a helicopter if you have the correct permission by r
 Submarines: Right click to enter the front camera (You won't be able to move the submarine there), press space to exit the camera.<br>
 
 ## Bikes
+/bikeshop
 ### Black
 Price: 400 <br>
 Max Speed: 1.0 <br>
@@ -36,6 +37,7 @@ Fuel Capacity: 575 <br>
 Fuel Waste Speed: 0.70 <br>
 
 ## Cars
+/carshop
 ### Black
 Price: 650 <br>
 Max Speed: 1.1 <br>
@@ -59,6 +61,7 @@ Fuel Capacity: 790<br>
 Fuel Waste Speed: 0.80<br>
 
 ## Trains
+/trainshop
 ### Slow Train
 Price: 900<br>
 Max Speed: 0.7<br>
@@ -78,6 +81,7 @@ Health: 60<br>
 Fuel Capacity: 1700<br>
 Fuel Waste Speed: 0.70<br>
 ## Rafts
+/raftshop
 ### Old
 Price: 100<br>
 Max Speed: 0.6<br>
@@ -90,7 +94,9 @@ Health: 14<br>
 Price: 325<br>
 Max Speed: 1.0<br>
 Health: 16<br>
+
 ## Helicopters
+/helishop
 ### Tiger (H1)
 Price: 3000<br>
 Max Speed: 0.8<br>
@@ -112,7 +118,9 @@ Missile Power: 2.5<br>
 Health: 39<br>
 Fuel Capacity: 1000<br> 
 Fuel Waste Speed: 1.4<br>
+
 ## Tanks
+/tankshop
 ### T-34 (T1)
 Price: 2700<br>
 Max Speed: 0.25<br>
