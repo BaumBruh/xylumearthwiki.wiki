@@ -113,4 +113,25 @@ Health: 39<br>
 Fuel Capacity: 1000<br> 
 Fuel Waste Speed: 1.4<br>
 ## Tanks
+### T-34 (T1)
+Price: 2700<br>
+Max Speed: 0.25<br>
+Missile Power: 4.0<br>
+Health: 56<br>
+Fuel Capacity: 1500<br> 
+Fuel Waste Speed: 1.5<br>
+### Tiger 1 (T2)
+Price: 3300<br>
+Max Speed: 0.22<br> 
+Missile Power: 4.6<br>
+Health: 62<br>
+Fuel Capacity: 1660<br> 
+Fuel Waste Speed: 1.7<br>
+### M1A2 Abrams (T3)
+Price: 3700<br>
+Max Speed: 0.30<br>
+Missile Power: 5.1<br> 
+Health: 74<br>
+Fuel Capacity: 1700<br>
+Fuel Waste Speed: 1.4<br>
 
