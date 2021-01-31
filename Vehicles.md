@@ -65,3 +65,16 @@ Max Speed: 0.7<br>
 Health: 50<br>
 Fuel Capacity: 1500<br>
 Fuel Waste Speed: 0.65<br>
+### Regular Train
+Price: 1300<br>
+Max Speed: 0.9<br>
+Health: 55<br>
+Fuel Capacity: 1600<br>
+Fuel Waste Speed: 0.75<br>
+### Fast Train
+Price: 2000<br>
+Max Speed: 1.1<br>
+Health: 60<br>
+Fuel Capacity: 1700<br>
+Fuel Waste Speed: 0.70<br>
+## Rafts
