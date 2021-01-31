@@ -78,3 +78,16 @@ Health: 60<br>
 Fuel Capacity: 1700<br>
 Fuel Waste Speed: 0.70<br>
 ## Rafts
+### Old
+Price: 100<br>
+Max Speed: 0.6<br>
+Health: 10<br>
+### Nether
+Price: 245<br>
+Max Speed: 0.8<br>
+Health: 14<br>
+### Pirate
+Price: 325<br>
+Max Speed: 1.0<br>
+Health: 16<br>
+
