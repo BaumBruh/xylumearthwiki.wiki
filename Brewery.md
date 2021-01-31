@@ -57,3 +57,5 @@ Age time:
 * 3 days
 
 Difficulty level: 1
+
+Note: Wiki will get fully updated to include all possible recipes but in the meantime: https://github.com/DieReicheErethons/Brewery/wiki/Recipes
