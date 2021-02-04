@@ -7,7 +7,7 @@
 **@Laika#8959** - Admin <br>
 **@EmbedDead#3218**  - Senior Moderator <br>
 **@Communist Bears#0881**  - Moderator <br>
-**@UniqueSpace#9886**  - Mod <br>
+**@UniqueSpace#9886**  - Moderator <br>
 **@UsernameWasTaken#2255** - Staff In Training <br>
 
 You can always contact the staff via the Ticket System on Discord or in the #questions channel on our Discord!
