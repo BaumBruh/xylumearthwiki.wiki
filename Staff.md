@@ -10,4 +10,4 @@
 **@UniqueSpace#9886**  - Moderator <br>
 **@UsernameWasTaken#2255** - Staff In Training <br>
 
-You can always contact the staff via the Ticket System on Discord or in the #questions channel on our Discord!
+You can always contact the staff via the Ticket System on Discord or asking in DMs!
