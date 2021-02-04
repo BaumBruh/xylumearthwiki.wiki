@@ -45,5 +45,5 @@
 
 ### DONATOR RULES
 * > 1.Don't tfly in pvp.
-* >      1a. Don't initiate pvp in tfly
+* > 1a. Don't initiate pvp in tfly
 * > Do Not Have More than 1 color in your nick.
