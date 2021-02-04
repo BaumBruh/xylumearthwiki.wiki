@@ -44,6 +44,5 @@
 > 6. Posting gore or videos showing death in nsfw is cause for immediate ban from the discord. 
 
 ### DONATOR RULES
- > 1.Don't tfly in pvp.
- > 1a. Don't initiate pvp in tfly
- > Do Not Have More than 1 color in your nick.
+ > 1.Don't tfly in pvp nor initiate pvp in tfly.
+ 
