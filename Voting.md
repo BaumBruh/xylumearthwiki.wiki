@@ -10,4 +10,4 @@ Voting is a great way to help the server while also gaining money and rewards. H
 * https://www.planetminecraft.com/server/xylum-earth/vote/
 
 
-You can get up to 120$ / day with voting!
+You can get up to 128$ / day with voting!
