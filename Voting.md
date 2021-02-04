@@ -6,8 +6,8 @@ Voting is a great way to help the server while also gaining money and rewards. H
 **?vote** if you are on Xylum Discord<br>
 **!d bump** if you want to bump our discord server (no rewards)<br>
 
-https://minecraft-mp.com/server-s251332
-https://www.planetminecraft.com/server/xylum-earth/vote/
+* https://minecraft-mp.com/server-s251332
+* https://www.planetminecraft.com/server/xylum-earth/vote/
 
 
 You can get up to 120$ / day with voting!
