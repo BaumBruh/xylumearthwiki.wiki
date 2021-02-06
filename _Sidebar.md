@@ -6,6 +6,7 @@
 *  [Voting](https://github.com/BaumBruh/xylumearthwiki/wiki/Voting) <br>
 ### Earth
 *  [Vehicles](https://github.com/BaumBruh/xylumearthwiki/wiki/Vehicles) <br>
+*  [Drugs](https://github.com/BaumBruh/xylumearthwiki/wiki/Drugs) <br>
 *  [Custom-Crafting](https://github.com/BaumBruh/xylumearthwiki/wiki/CustomCrafting) <br>
 *  [Economy](https://github.com/BaumBruh/xylumearthwiki/wiki/Economy) <br>
 *  [ChestShop](https://github.com/BaumBruh/xylumearthwiki/wiki/Staff) <br>
