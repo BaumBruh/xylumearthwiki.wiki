@@ -2,7 +2,7 @@ A good HowTo: [**Click here for Youtube Tutorial**](https://www.youtube.com/watc
 
 ## Some facts
 **Shift-RightClick** to pick up your Vehicle. <br>
-**Shift-LeftClick** to put fuel into your Vehicle <br>
+**Shift-LeftClick** to put fuel into your Vehicle (coal is used for fuel). <br>
 **RightClick** to enter your vehicle or enter as passenger into a foreign vehicle <br>
 You can throw tnt from a plane if you have the correct permission by right clicking TNT.<br>
 Planes will only fly once the take off speed is reached.<br>
