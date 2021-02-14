@@ -46,4 +46,9 @@
 ### DONATOR RULES
  > 1. Do not tfly in pvp nor initiate pvp in tfly.
  > 2. Do not have more than **ONE** color in your nick.
+
+### WAR RULES
+ > 1. Only moderate-size functional military constructions are allowed in the siegezone (forts, ramps, traps etc.). No block changes for other reasons.
+ > 2. Don't surround a town with another town.
+
  
