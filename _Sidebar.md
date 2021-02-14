@@ -9,7 +9,7 @@
 *  [Drugs](https://github.com/BaumBruh/xylumearthwiki/wiki/Drugs) <br>
 *  [Custom-Crafting](https://github.com/BaumBruh/xylumearthwiki/wiki/CustomCrafting) <br>
 *  [Economy](https://github.com/BaumBruh/xylumearthwiki/wiki/Economy) <br>
-*  [ChestShop](https://github.com/BaumBruh/xylumearthwiki/wiki/ChestShopReal) <br>
+*  [ChestShop](https://github.com/BaumBruh/xylumearthwiki/wiki/ChestShop) <br>
 *  [Towny](https://github.com/BaumBruh/xylumearthwiki/wiki/Towny) <br>
 *  [mcMMO](https://github.com/BaumBruh/xylumearthwiki/wiki/mcMMO) <br>
 *  [Lockette](https://github.com/BaumBruh/xylumearthwiki/wiki/Lockette) <br>
