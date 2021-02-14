@@ -2,4 +2,4 @@ You can sell gold to the Console with /shop, then clicking ores in the shop GUI,
 
 You can also make ChestShops and trade with other players.
 
-Claims cost 10$ Per 1 Chunk. 
+View this page for Towny prices. https://github.com/BaumBruh/xylumearthwiki/wiki/Towny
