@@ -8,3 +8,5 @@ The formatting for setting up a chest shop goes as follows:
 ### ? (this becomes the item inside the chest)
 
 Example: ![](https://cdn.discordapp.com/attachments/805209918693048360/810366080400752650/chestshop.png)
+
+Players will recieve that item from the chest into their inventory. After the sign has been clicked enough and the chest is empty, it will need to be refilled.
