@@ -1,1 +1,9 @@
-test
+You can create ChestShops that sell items from inside a chest! Anything can be sold through a ChestShop.
+
+The formatting for setting up a chest shop goes as follows:
+
+### (leave this line blank, it becomes your ingame name)
+### (amount you want to sell every time someone clicks the sign to buy)
+### (price per amount sold)
+### ? (this becomes the item inside the chest)
+
