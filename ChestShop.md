@@ -7,3 +7,4 @@ The formatting for setting up a chest shop goes as follows:
 ### (price per amount sold)
 ### ? (this becomes the item inside the chest)
 
+Example: ![](https://cdn.discordapp.com/attachments/805209918693048360/810366080400752650/chestshop.png)
