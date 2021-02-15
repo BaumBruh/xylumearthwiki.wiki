@@ -5,6 +5,7 @@
 *  [Ranks](https://github.com/BaumBruh/xylumearthwiki/wiki/Ranks) <br>
 *  [Voting](https://github.com/BaumBruh/xylumearthwiki/wiki/Voting) <br>
 ### Earth
+*  [War](https://github.com/BaumBruh/xylumearthwiki/wiki/War) <br>
 *  [Vehicles](https://github.com/BaumBruh/xylumearthwiki/wiki/Vehicles) <br>
 *  [Drugs](https://github.com/BaumBruh/xylumearthwiki/wiki/Drugs) <br>
 *  [Custom-Crafting](https://github.com/BaumBruh/xylumearthwiki/wiki/CustomCrafting) <br>
