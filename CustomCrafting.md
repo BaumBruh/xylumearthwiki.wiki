@@ -3,7 +3,8 @@ Our custom crafting plugin is called Alchema.<br>
 
 To create an alchemy cauldron, place a campfire under a cauldron with water in it. Wait for the water to boil.
 
-Vial crafting recipe:
+Vial crafting recipe:<br>
+
 ![](https://cdn.discordapp.com/attachments/769725464528289834/812370311600668723/Screen_Shot_2021-02-19_at_9.07.21_AM.png)
 
 
