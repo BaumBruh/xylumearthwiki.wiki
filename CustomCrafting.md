@@ -13,4 +13,6 @@ Vials are **NOT** the same as Glass Bottles.
 
 **Any items thrown into the cauldron on accident or not used in recipes can be recovered by breaking the cauldron!**
 
+### Recipes
+
 
