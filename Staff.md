@@ -3,6 +3,8 @@
 **@Qυαɾα#8008**  - Founder <br>
 **@Moose!#0034**  - Owner (Staff Manager) <br>
 **@Baum#1585** - Developer [LOA] <br>
+**@PeakPrawn90#5985** - Developer
+**@Caveman#7425** - Developer
 **@Callocat#7966** - Head Admin <br>
 **@EmbedDead#3218**  - Senior Moderator <br>
 **@UniqueSpace#9886**  - Moderator <br>
