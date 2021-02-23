@@ -49,6 +49,6 @@
 
 ### WAR RULES
  > 1. Only moderate-size functional military constructions are allowed in the siegezone (forts, ramps, traps etc.). No block changes for other reasons.
- > 2. Don't surround a town with another town.
+ > 2. Don't surround a town with another town/outposts/claims.
 
  
