@@ -6,9 +6,9 @@
 **@PeakPrawn90#5985** - Developer <br>
 **@Caveman#7425** - Developer <br>
 **@Callocat#7966** - Head Admin <br>
-**@EmbedDead#3218**  - Senior Moderator <br>
+**@EmbedDead#3218**  - Admin <br>
 **@UniqueSpace#9886**  - Moderator <br>
-**@UsernameWasTaken#2255** - Staff In Training <br>
+**@UsernameWasTaken#2255** - Moderator <br>
 **@jovv#5389** - Staff In Training <br>
 **@James V#7567** - Staff In Training <br>
 
