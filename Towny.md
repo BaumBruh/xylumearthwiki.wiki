@@ -1,5 +1,4 @@
-* Towny Is A Plugin Which Enables Your Very Own Town And Nation. You can battle against other nations when war is added in the near future.
-
+* Towny Is A Plugin Which Enables Your Very Own Town And Nation. On our server you can go to war with an opposing nation!
 ### PRICES FOR NATIONS AND TOWNS
 * Town = $250 Claim = $10
 * Nation = $1000
