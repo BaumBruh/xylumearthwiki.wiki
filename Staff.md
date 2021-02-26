@@ -4,7 +4,6 @@
 **@Moose!#0034**  - Owner (Staff Manager) <br>
 **@Baum#1585** - Developer [LOA] <br>
 **@PeakPrawn90#5985** - Developer <br>
-**@Caveman#7425** - Developer <br>
 **@Callocat#7966** - Head Admin <br>
 **@EmbedDead#3218**  - Admin <br>
 **@UniqueSpace#9886**  - Moderator <br>
