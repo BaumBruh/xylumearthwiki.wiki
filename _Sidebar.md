@@ -8,7 +8,7 @@
 *  [War](https://github.com/BaumBruh/xylumearthwiki/wiki/War) <br>
 *  [Vehicles](https://github.com/BaumBruh/xylumearthwiki/wiki/Vehicles) <br>
 *  [Drugs](https://github.com/BaumBruh/xylumearthwiki/wiki/Drugs) <br>
-*  [Custom-Crafting](https://github.com/BaumBruh/xylumearthwiki/wiki/CustomCrafting) <br>
+*  [Custom-Crafting](https://github.com/BaumBruh/xylumearthwiki/wiki/Custom-Crafting) <br>
 *  [Economy](https://github.com/BaumBruh/xylumearthwiki/wiki/Economy) <br>
 *  [ChestShop](https://github.com/BaumBruh/xylumearthwiki/wiki/ChestShop) <br>
 *  [Towny](https://github.com/BaumBruh/xylumearthwiki/wiki/Towny) <br>
