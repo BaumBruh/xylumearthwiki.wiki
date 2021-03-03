@@ -2,7 +2,7 @@
 
 **@Qυαɾα#8008**  - Founder <br>
 **@Moose!#0034**  - Owner (Staff Manager) <br>
-**@Baum#1585** - Developer  <br>
+**@Baum#1585** - Head Developer  <br>
 **@PeakPrawn90#5985** - Developer <br>
 **@Hafixion#4092** - Developer <br>
 **@Callocat#7966** - Head Admin <br>
