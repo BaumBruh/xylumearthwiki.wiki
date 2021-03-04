@@ -7,7 +7,7 @@
 ### Earth
 *  [War](https://github.com/BaumBruh/xylumearthwiki/wiki/War) <br>
 *  [Vehicles](https://github.com/BaumBruh/xylumearthwiki/wiki/Vehicles) <br>
-*  [Movecraft](https://github.com/BaumBruh/xylumearthwiki/wiki/Vehicles) <br>
+*  [Movecraft](https://github.com/BaumBruh/xylumearthwiki/wiki/Movecraft) <br>
 *  [Drugs](https://github.com/BaumBruh/xylumearthwiki/wiki/Drugs) <br>
 *  [Custom-Crafting](https://github.com/BaumBruh/xylumearthwiki/wiki/Custom-Crafting) <br>
 *  [Economy](https://github.com/BaumBruh/xylumearthwiki/wiki/Economy) <br>
