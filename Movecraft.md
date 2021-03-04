@@ -7,22 +7,42 @@ Watch a Tutorial from Stephen Hawking about Movecraft: **https://www.youtube.com
 ## Ship Types
 
 ### Barge
-maxSize: 1000
-minSize: 300
-speed: 6.5
+maxSize: 1000 <br>
+minSize: 300<br>
+speed: 6.5<br>
 
 ### Brig
-maxSize: 800
-minSize: 500
-speed: 9.0
+maxSize: 800<br>
+minSize: 500<br>
+speed: 9.0<br>
 
 ### Frigate
-maxSize: 1350
-minSize: 700
-speed: 7.0
+maxSize: 1350<br>
+minSize: 700<br>
+speed: 7.0<br>
 
 ### Galleon
-maxSize: 1850
-minSize: 1200
-speed: 8.5
+maxSize: 1850<br>
+minSize: 1200<br>
+speed: 8.5<br>
+
+### Indiaman
+maxSize: 3000<br>
+minSize: 1800<br>
+speed: 9.0<br>
+
+### Raft
+maxSize: 50<br>
+minSize: 10<br>
+speed: 3.0<br>
+
+### Schooner
+maxSize: 500<br>
+minSize: 150<br>
+speed: 7.0<br>
+
+### Yacht
+maxSize: 2200<br>
+minSize: 300<br>
+speed: 11.0<br>
 
