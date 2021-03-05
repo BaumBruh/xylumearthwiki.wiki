@@ -22,7 +22,6 @@ Block requirements: Planks 30-70%<br>
 maxSize: 800<br>
 minSize: 500<br>
 speed: 9.0<br>
-Block requirements: PLanks min. 35%<br>
 
 ### Barge
 maxSize: 1000 <br>
