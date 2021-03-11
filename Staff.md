@@ -9,7 +9,6 @@
 **@EmbedDead#3218**  - Admin <br>
 **@UniqueSpace#9886**  - Moderator <br>
 **@UsernameWasTaken#2255** - Moderator <br>
-**@jovv#5389** - Staff In Training  <br>
 **@James V#7567** - Staff In Training <br>
 
 You can always contact the staff via the Ticket System on Discord or asking in DMs!
