@@ -9,5 +9,6 @@
 **@EmbedDead#3218**  - Admin <br>
 **@UsernameWasTaken#2255** - Moderator <br>
 **@James V#7567** - Staff In Training <br>
+**@CinnamonToastPunch#7034** - Staff In Training <br>
 
 You can always contact the staff via the Ticket System on Discord or asking in DMs!
